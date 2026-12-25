@@ -402,9 +402,9 @@
   "name": "링크애니",
   "lang": "ko",
   "baseUrl": "https://linkani.tv",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "isNsfw": false,
-  "sourceCodeUrl": "https://mirmirudad.github.io/mgymextra/x/linkani.min.js?v=1.0.2",
+  "sourceCodeUrl": "https://mirmirudad.github.io/mgymextra/x/linkani.min.js?v=1.0.3",
   "iconUrl": "https://mirmirudad.github.io/mgymextra/i/icon.png"
  },
  {
