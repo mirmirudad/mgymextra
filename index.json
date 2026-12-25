@@ -345,9 +345,9 @@
   "name": "Anilife",
   "lang": "ko",
   "baseUrl": "https://anilife01.tv",
-  "version": "1.1.8",
+  "version": "1.1.9",
   "isNsfw": false,
-  "sourceCodeUrl": "https://mirmirudad.github.io/mgymextra/x/anilife.min.js?v=1.1.8",
+  "sourceCodeUrl": "https://mirmirudad.github.io/mgymextra/x/anilife.min.js?v=1.1.9",
   "iconUrl": "https://mirmirudad.github.io/mgymextra/i/icon.png"
  },
  {
