@@ -226,11 +226,11 @@
   "id": 68925355,
   "name": "Toki 만화",
   "lang": "ko",
-  "baseUrl": "https://newtoki1.org",
-  "version": "1.0.33",
+  "baseUrl": "https://toki45.com",
+  "version": "1.0.34",
   "isNsfw": false,
   "additionalParams": "{\"section\":\"manhwa\"}",
-  "sourceCodeUrl": "https://mirmirudad.github.io/mgymextra/x/toki.min.js?v=1.0.33",
+  "sourceCodeUrl": "https://mirmirudad.github.io/mgymextra/x/toki.min.js?v=1.0.34",
   "iconUrl": "https://mirmirudad.github.io/mgymextra/i/icon.png"
  },
  {
@@ -246,11 +246,11 @@
   "id": 1153259314,
   "name": "Toki 웹툰",
   "lang": "ko",
-  "baseUrl": "https://newtoki1.org",
-  "version": "1.0.33",
+  "baseUrl": "https://toki45.com",
+  "version": "1.0.34",
   "isNsfw": false,
   "additionalParams": "{\"section\":\"webtoon\"}",
-  "sourceCodeUrl": "https://mirmirudad.github.io/mgymextra/x/toki.min.js?v=1.0.33",
+  "sourceCodeUrl": "https://mirmirudad.github.io/mgymextra/x/toki.min.js?v=1.0.34",
   "iconUrl": "https://mirmirudad.github.io/mgymextra/i/icon.png"
  },
  {
